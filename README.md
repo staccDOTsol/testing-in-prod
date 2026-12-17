@@ -1,3 +1,9 @@
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+
+▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+
+---
+
 # app.burnpr.fun
 
 A proof of concept for [burnpr.fun](https://burnpr.fun) — a product where every feature exists because someone burned an NFT and spent one prompt on it. This app is deployed at the `app.burnpr.fun` subdomain, itself a burn: an IRC-flavored onchain chat SaaS boilerplate, unchanged in function, restyled around its home:
